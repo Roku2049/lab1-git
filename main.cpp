@@ -18,7 +18,7 @@ int main()
     double a;
 
     do {
-        cout << "\n========================================\n";
+        cout << "\n=========GOOOOOODDDDD===============================\n";
         cout << "  REGULAR HEXAGON CALCULATOR\n";
         cout << "  Variant 11\n";
         cout << "========================================\n";
