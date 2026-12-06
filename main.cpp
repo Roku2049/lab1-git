@@ -18,7 +18,7 @@ int main()
     double a;
 
     do {
-        cout << "\n========================================\n";
+        cout << "\n====errorrrr=========================\n";
         cout << "  ERRRROOOOOOOORRRRRR\n";
         cout << "  Variant 11\n";
         cout << "========================================\n";
