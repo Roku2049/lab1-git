@@ -18,8 +18,10 @@ int main()
     double a;
 
     do {
-        cout << "\n====errorrrr=========================\n";
-        cout << "  ERRRROOOOOOOORRRRRR\n";
+
+        cout << "\n========================================\n";
+        cout << "  REGULAR HEXAGON CALCULATOR\n";
+
         cout << "  Variant 11\n";
         cout << "========================================\n";
         cout << "1. Calculate area (cm^2)\n";
