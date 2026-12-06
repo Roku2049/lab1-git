@@ -19,7 +19,7 @@ int main()
 
     do {
         cout << "\n========================================\n";
-        cout << "  REGULAR HEXAGON CALCULATOR\n";
+        cout << "  ERRRROOOOOOOORRRRRR\n";
         cout << "  Variant 11\n";
         cout << "========================================\n";
         cout << "1. Calculate area (cm^2)\n";
