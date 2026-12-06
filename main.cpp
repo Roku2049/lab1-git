@@ -1,35 +1,31 @@
-// Лабораторная работа № 1. Вариант 11.
-// Выполнил: Конох Олег ПИ-62.
-
 #include <iostream>
 #include <cmath>
 
 using namespace std;
 
-// ===== Расчётные функции варианта =====
-
-// Площадь правильного шестиугольника со стороной a
+// Площадь правильного шестиугольника
 double hexagonArea(double a) {
     return (3.0 * sqrt(3.0) / 2.0) * a * a;
 }
 
-// Периметр правильного шестиугольника со стороной a
+// Периметр правильного шестиугольника
 double hexagonPerimeter(double a) {
     return 6 * a;
 }
-
-// ===== Главная функция: меню =====
 int main()
 {
     int choice;
     double a;
 
     do {
-        cout << "\n=== Variant 11: Regular hexagon ===\n";
-        cout << "1. Calculate area\n";
-        cout << "2. Calculate perimeter\n";
+        cout << "\n========================================\n";
+        cout << "  REGULAR HEXAGON CALCULATOR\n";
+        cout << "  Variant 11\n";
+        cout << "========================================\n";
+        cout << "1. Calculate area (cm^2)\n";
+        cout << "2. Calculate perimeter (cm)\n";
         cout << "0. Exit\n";
-        cout << "Choose an option: ";
+        cout << "Choose an option (0-2): ";
         cin >> choice;
 
         if (!cin) {
@@ -38,7 +34,7 @@ int main()
 
         switch (choice) {
             case 1:
-                cout << "Enter side length: ";
+                cout << "Enter side length a (cm): ";
                 cin >> a;
 
                 if (!cin) {
@@ -46,14 +42,15 @@ int main()
                 }
 
                 if (a <= 0) {
-                    cout << "Side length must be positive.\n";
+                    cout << "Error: side length must be positive.\n";
                 } else {
-                    cout << "Area = " << hexagonArea(a) << "\n";
+                    cout << "Hexagon area S = "
+                         << hexagonArea(a) << " cm^2\n";
                 }
                 break;
 
             case 2:
-                cout << "Enter side length: ";
+                cout << "Enter side length a (cm): ";
                 cin >> a;
 
                 if (!cin) {
@@ -61,9 +58,10 @@ int main()
                 }
 
                 if (a <= 0) {
-                    cout << "Side length must be positive.\n";
+                    cout << "Error: side length must be positive.\n";
                 } else {
-                    cout << "Perimeter = " << hexagonPerimeter(a) << "\n";
+                    cout << "Hexagon perimeter P = "
+                         << hexagonPerimeter(a) << " cm\n";
                 }
                 break;
 
@@ -72,7 +70,7 @@ int main()
                 break;
 
             default:
-                cout << "Invalid option.\n";
+                cout << "Invalid option. Enter 0, 1 or 2.\n";
         }
     } while (choice != 0);
 
